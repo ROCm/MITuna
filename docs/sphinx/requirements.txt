@@ -10,7 +10,7 @@ breathe==4.35.0
 celery==5.3.4
 cryptography==43.0.1
 decorator==4.3.0
-docutils==0.20
+docutils==0.23.1
 flask==2.2.5
 flower==2.0.1
 idna==3.7
